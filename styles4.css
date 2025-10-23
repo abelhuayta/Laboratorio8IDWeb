@@ -1,0 +1,86 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; 
+    color: #333;
+}
+h1 {
+    color: #007bff; 
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+nav {
+    background-color: #343a40; 
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px; 
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #007bff; 
+}
+
+.main-content {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.contenedor p {
+    color: blue; 
+}
+
+h2 + p {
+    color: red; 
+}
+
+h2 ~ p {
+    color: green;
+}
+#lista-tareas li {
+    padding: 5px;
+    margin: 5px 0;
+    list-style: none; 
+    counter-increment: task-counter; 
+}
+#lista-tareas li:nth-child(odd) {
+    background-color: #f2f2f2; 
+}
+#lista-tareas li:nth-child(even) {
+    background-color: #cccccc; 
+}
+#lista-tareas li::before {
+    content: counter(task-counter) ". ==> " ; 
+    font-weight: bold;
+    margin-right: 5px;
+    color: #333;
+}
+#lista-tareas li:hover {
+    cursor: pointer; 
+    background-color: #e0e0e0; 
+}
+#lista-tareas li.hecha::after {
+    content: " \\/"; 
+    color: darkgreen;
+    font-weight: bold;
+    margin-left: 10px;
+}

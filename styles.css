@@ -1,0 +1,97 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; 
+    color: #333;
+}
+h1 {
+    color: #007bff; 
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+nav {
+    background-color: #343a40; 
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px; 
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #007bff; 
+}
+
+.main-content {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.contenedor p {
+    color: blue; 
+}
+
+h2 + p {
+    color: red; 
+}
+
+h2 ~ p {
+    color: green;
+}
+h1 {
+    text-align: center;
+}
+
+p::first-line {
+    font-weight: bold;
+}
+
+p::first-letter {
+    font-size: 3em;
+    font-family: "Old English Text MT", "Goudy Old Style", serif;
+    float: left;
+    line-height: 0.5;
+    margin-right: 8px;
+    color: darkred;
+}
+
+::selection {
+    background: yellow;
+    color: red;
+}
+
+.servicios {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Flecha antes del título */
+.servicios::before {
+    content: "--> ";
+    color: blue;
+}
+
+/* Flecha después del título */
+.servicios::after {
+    content: " <---";
+    color: green;
+}

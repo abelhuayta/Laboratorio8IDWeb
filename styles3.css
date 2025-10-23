@@ -1,0 +1,27 @@
+ul li a {
+    text-decoration: none; 
+    padding: 5px 10px;  
+    display: inline-block; 
+    margin: 5px 0;   
+}
+ul li a:link {
+    color: green;
+    background-color: #e6ffe6; 
+    border: 1px solid green;
+}
+ul li a:visited {
+    color: purple;
+    background-color: #f3e6ff; 
+    border: 1px solid purple;
+}
+ul li a:hover {
+    color: white; 
+    background-color: red;
+    border: 1px solid red;
+    text-decoration: underline;
+}
+ul li a:active {
+    color: black; 
+    background-color: orange;
+    border: 1px solid orange;
+}
